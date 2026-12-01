@@ -43,8 +43,10 @@ https://colab.research.google.com/drive/11I6Sxp8SjLS8AS7kO2HBOlr6m4m2vInF#scroll
 
 ## Files
 
-- `upworthy_headline_analysis.ipynb`: full analysis notebook
-- `[headline_results.png]: results chart
+full analysis notebook: 
+upworthy_headline_analysis.ipynb
+
+results chart:  https://colab.research.google.com/drive/11I6Sxp8SjLS8AS7kO2HBOlr6m4m2vInF#scrollTo=G6h2W2vhe7sb&fullscreenOutput=true
 
 ## Notes
 
