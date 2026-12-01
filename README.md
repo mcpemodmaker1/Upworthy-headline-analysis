@@ -23,7 +23,7 @@ A/B testing analysis of a large dataset from Upworthy on how headline wording af
 
 ## Results
 
-
+https://colab.research.google.com/drive/11I6Sxp8SjLS8AS7kO2HBOlr6m4m2vInF#scrollTo=G6h2W2vhe7sb&fullscreenOutput=true 
 
 | Headline type | Tests compared | Change in CTR | 95% CI |
 |---|---|---|---|
@@ -44,8 +44,8 @@ A/B testing analysis of a large dataset from Upworthy on how headline wording af
 ## Files
 
 - `upworthy_headline_analysis.ipynb`: full analysis notebook
-- `headline_results.png`: results chart
+- `[headline_results.png]: results chart
 
 ## Notes
 
-An AI assistant helped with code and planning. I reviewed and ran all analysis and checked the outputs.
+An AI assistant helped with some analysis code and planning. I reviewed and ran all analysis and checked the outputs.
